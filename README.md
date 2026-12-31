@@ -12,7 +12,7 @@ Jubbio için geliştirilmiş, 2–6 kişilik gerçek zamanlı veya akıllı botl
 ## Bağlantılar
 - **Hizmet Şartları:** https://mavizil.github.io/uno-jubbio/terms.html
 - **Gizlilik Politikası:** https://mavizil.github.io/uno-jubbio/privacy.html
-- **Topluluk ve Destek:** https://jubbio.com/invite/riqyyQR1
+- **Topluluk ve Destek:** https://jubbio.com/invite/kemalistbirlik
 
 ---
 **Geliştirici:** Mavi_zil
